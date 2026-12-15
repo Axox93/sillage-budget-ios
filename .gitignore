@@ -1,0 +1,13 @@
+data/
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.mobileprovision
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.ipa
+*.xcarchive
+.DS_Store
