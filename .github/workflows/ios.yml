@@ -2,6 +2,7 @@ name: iPhone
 
 on:
   push:
+    paths-ignore: ['.github/workflows/ipa.yml']
   workflow_dispatch:
 
 permissions:
