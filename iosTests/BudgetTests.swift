@@ -25,8 +25,8 @@ final class BudgetTests: XCTestCase {
     }
 
     private func operation(_ id: String, date: String, amount: Int, excluded: Bool = false,
-                           category: Category = .groceries) -> Operation {
-        Operation(id: id, accountId: "test", date: date, label: id, amount: amount,
+                           category: Sillage.Category = .groceries) -> Sillage.Operation {
+        Sillage.Operation(id: id, accountId: "test", date: date, label: id, amount: amount,
                   category: category, excluded: excluded)
     }
 }
