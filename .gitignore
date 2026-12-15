@@ -3,11 +3,16 @@ data/
 .env.*
 !.env.example
 *.pem
+*.key
 *.p12
 *.mobileprovision
 *.xcuserstate
 xcuserdata/
 DerivedData/
+.build/
+Generated/
+*.xcodeproj/
+*.xcresult/
 *.ipa
 *.xcarchive
 .DS_Store

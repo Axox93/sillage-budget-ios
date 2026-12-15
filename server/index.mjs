@@ -133,7 +133,7 @@ async function synchronize(request) {
       const syncedAt = new Date().toISOString();
       try {
         const session = await bank('/sessions/' + encodeURIComponent(connection.sessionId));
-        if (['EXPIRED', 'REVOKED', 'CLOSED'].includes(session.status)) {
+        if (['EXPIRED', 'REVOKED', 'CLOSED', 'CANCELLED', 'INVALID'].includes(session.status)) {
           connection.expired = true;
           continue;
         }
