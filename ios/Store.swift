@@ -122,7 +122,8 @@ final class BudgetStore: ObservableObject {
         await perform {
             guard let url = URL(string: address.trimmingCharacters(in: .whitespacesAndNewlines)),
                   url.scheme == "https", url.host != nil, url.user == nil, url.password == nil,
-                  url.query == nil, url.fragment == nil, ["", "/"].contains(url.path),
+                  url.query == nil, url.fragment == nil,
+                  ["", "/", "/functions/v1/sillage", "/functions/v1/sillage/"].contains(url.path),
                   key.count >= 32 else { throw AppError.message("Saisissez une adresse HTTPS et une clé d’accès valide.") }
             let candidate = Access(origin: url, key: key)
             let data: Snapshot = try await API(access: candidate).request("snapshot")
