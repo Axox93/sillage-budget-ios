@@ -5,11 +5,11 @@ private let lagoon = Color(red: 0.02, green: 0.54, blue: 0.93)
 private let night = Color(red: 0.015, green: 0.13, blue: 0.21)
 private let jade = Color(red: 0, green: 0.51, blue: 0.37)
 private let mist = Color(red: 0.92, green: 0.95, blue: 0.99)
-private let sky = LinearGradient(stops: [
+private var sky: some View { LinearGradient(stops: [
     .init(color: Color(red: 0.21, green: 0.68, blue: 1), location: 0),
     .init(color: mist, location: 0.15),
     .init(color: .white, location: 1)
-], startPoint: .top, endPoint: .bottom).ignoresSafeArea()
+], startPoint: .top, endPoint: .bottom).ignoresSafeArea() }
 
 private extension View {
     func panel() -> some View {
@@ -586,7 +586,7 @@ struct Dashboard: View {
                     Button("Configurer mon serveur") { settings = true }
                 }
             }
-        
+
     }
 }
 
